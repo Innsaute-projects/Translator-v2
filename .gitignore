@@ -1,0 +1,8 @@
+# Secrets: never commit real values
+.env
+api_keys.json
+
+# Runtime state
+data/
+__pycache__/
+*.pyc
