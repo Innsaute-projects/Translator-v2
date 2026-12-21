@@ -1,5 +1,6 @@
 # Secrets: never commit real values
 .env
+env
 api_keys.json
 
 # Runtime state
