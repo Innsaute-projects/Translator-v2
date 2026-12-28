@@ -13,7 +13,7 @@ This repository holds only what is needed to run the bot. The tests, the changel
 - **Settings for each server** with `/config show`, `/config set` and `/config reset`.
 - **Glossary** of terms that are never translated: `/glossary add`, `remove`, `list`.
 - **Moderation:** `/autotranslate server`, `channel`, `exclude`, `mute`, `unmute`, `list`.
-- **Post locks:** `/postlock` lets people lock their own forum posts.
+- **Post locks:** `/postlock` lets people lock their own forum posts. Admins can also have every new post of a forum locked.
 - **Several API keys** that take over from each other: `/apikey add`, `list`, `reset`, `remove` (bot owner only).
 - **`/ask`:** an AI chat for the owner and the users they allow.
 
